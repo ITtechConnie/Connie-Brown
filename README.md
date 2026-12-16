@@ -7,20 +7,20 @@ I'm an IT professional with 7+ years of Tier 1 and Tier 2 technical support expe
 I enjoy solving technical problems, learning new technologies, and building hands-on labs to strengthen my skills in IT infrastructure, networking, cloud computing, and cybersecurity.
 
 ## 🎓 Certifications
-
 - CompTIA A+
-- CompTIA Network+
 - Microsoft Azure Fundamentals (AZ-900)
-- Microsoft Azure AI Fundamentals (AI-901)
+- Microsoft Azure AI credential (AI-901)
 - LPI Linux Essentials (010-160)
+- CompTIA Network+
+- CompTIA Security+ (**In Progress**)
 
 ## 🛠️ Technical Skills
-
 - **Operating Systems:** Windows 10/11, Linux, macOS
 - **Networking:** TCP/IP, DNS, DHCP, Subnetting, Routing, Switching
-- **IT Support:** Tier 1/2 Support, Help Desk, Desktop Support, Troubleshooting
+- **IT Support:** Tier 1/2 Support, Help Desk, Desktop Support, Hardware/Software Troubleshooting
 - **Cloud:** Microsoft Azure Fundamentals
-- **Systems & Tools:** Active Directory, Microsoft 365, Command Line
+- **Systems & Tools:** Active Directory, Microsoft 365, Windows Command Line
+- **Security Fundamentals:** Access Control, MFA Concepts, Security Principles
 
 ## 🔬 Hands-On Labs & Projects
 
